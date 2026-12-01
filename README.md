@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-demurrage-ledger-hero-zh-light.webp" width="100%" alt="dsh-demurrage-ledger 横幅：台账的一行 → DL-003 日期与免箱期算式 → 一条带定位的发现（第 2 行 overdueDays）">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-zh-light.webp" width="100%" alt="dsh-demurrage-ledger 横幅：台账的一行 → DL-003 日期与免箱期算式 → 一条带定位的发现（第 2 行 overdueDays）">
 </picture>
 
 # dsh-demurrage-ledger
@@ -39,7 +39,7 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
 
 ## 它是什么
 
-![dsh-demurrage-ledger 真实终端运行](docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -48,8 +48,8 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
 它只列「材料内部能逐条指认的差异」：不判定费用由谁承担、费率是否合理、能否减免，也不判定金额是否可追偿——这些取决于承运人运价本、运输合同与商业谈判。全程纯内存计算：不联网、不调用模型、不改动你交进来的原件。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger 字段 × 规则矩阵：7 条规则只读取 10 个台账字段；实心圆点为报出定位字段（locator.field），空心圆环为参与对照字段；命中写入 issues[]，无法执行写入 skipped[]">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger 字段 × 规则矩阵：7 条规则只读取 10 个台账字段；实心圆点为报出定位字段（locator.field），空心圆环为参与对照字段；命中写入 issues[]，无法执行写入 skipped[]">
 </picture>
 
 ## 三步上手

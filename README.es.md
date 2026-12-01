@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
-  <img src="docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger: una fila del libro → la aritmética de fechas y días libres de DL-003 → un hallazgo localizado (fila 2, overdueDays)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger: una fila del libro → la aritmética de fechas y días libres de DL-003 → un hallazgo localizado (fila 2, overdueDays)">
 </picture>
 
 # dsh-demurrage-ledger
@@ -42,11 +42,11 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
 Solo enumera las diferencias que el propio material puede probar: no decide quién soporta el cargo, si la tarifa es razonable, si cabe una exención ni si el importe es recuperable — eso depende de la tarifa del transportista, del contrato de transporte y de la negociación comercial. Todo se ejecuta en memoria: sin red, sin llamada al modelo y sin modificar el archivo que entregas.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="Matriz de campos × reglas de dsh-demurrage-ledger: las siete reglas solo leen diez campos del libro; el punto relleno marca el campo donde se localiza el hallazgo (locator.field) y el anillo un campo de comparación; los hallazgos van a issues[] y las comprobaciones no ejecutadas a skipped[]">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="Matriz de campos × reglas de dsh-demurrage-ledger: las siete reglas solo leen diez campos del libro; el punto relleno marca el campo donde se localiza el hallazgo (locator.field) y el anillo un campo de comparación; los hallazgos van a issues[] y las comprobaciones no ejecutadas a skipped[]">
 </picture>
 
-![dsh-demurrage-ledger: ejecución real de terminal](docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

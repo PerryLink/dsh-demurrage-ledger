@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
-  <img src="docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger banner: one ledger row → the DL-003 date and free-day arithmetic → one located finding (row 2, overdueDays)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger banner: one ledger row → the DL-003 date and free-day arithmetic → one located finding (row 2, overdueDays)">
 </picture>
 
 # dsh-demurrage-ledger
@@ -44,11 +44,11 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
 It lists only the differences the material itself can evidence: it does not decide who bears the charge, whether a rate is reasonable, whether a waiver is available, or whether the amount is recoverable — those depend on the carrier's tariff, the contract of carriage and commercial negotiation. Everything runs in memory: no network, no model call, and the file you hand in is never modified.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger field × rule matrix: the seven rules read ten ledger fields only; a filled dot marks the field a finding is located on (locator.field), a ring marks a field the rule compares against; hits go to issues[], checks that cannot run go to skipped[]">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger field × rule matrix: the seven rules read ten ledger fields only; a filled dot marks the field a finding is located on (locator.field), a ring marks a field the rule compares against; hits go to issues[], checks that cannot run go to skipped[]">
 </picture>
 
-![dsh-demurrage-ledger: real terminal run](docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

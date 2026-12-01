@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
-  <img src="docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger बैनर: बही की एक पंक्ति → DL-003 दिनांक और मुफ़्त-दिन गणना → स्थान के साथ एक निष्कर्ष (पंक्ति 2, overdueDays)">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger बैनर: बही की एक पंक्ति → DL-003 दिनांक और मुफ़्त-दिन गणना → स्थान के साथ एक निष्कर्ष (पंक्ति 2, overdueDays)">
 </picture>
 
 # dsh-demurrage-ledger
@@ -42,11 +42,11 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
 यह केवल वे अंतर गिनाता है जिन्हें सामग्री स्वयं प्रमाणित कर सकती है: यह तय नहीं करता कि शुल्क कौन वहन करेगा, दर उचित है या नहीं, छूट संभव है या नहीं, या राशि वसूली योग्य है या नहीं — ये वाहक की दर-सूची, परिवहन अनुबंध और वाणिज्यिक बातचीत पर निर्भर हैं। सब कुछ मेमोरी में चलता है: कोई नेटवर्क नहीं, कोई मॉडल कॉल नहीं, और आपकी दी गई फ़ाइल कभी नहीं बदली जाती।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger फ़ील्ड × नियम मैट्रिक्स: सात नियम केवल दस बही फ़ील्ड पढ़ते हैं; भरा बिंदु वह फ़ील्ड है जहाँ निष्कर्ष स्थित है (locator.field) और छल्ला तुलना का फ़ील्ड है; मिलान issues[] में और न चल पाने वाली जाँच skipped[] में जाती है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger फ़ील्ड × नियम मैट्रिक्स: सात नियम केवल दस बही फ़ील्ड पढ़ते हैं; भरा बिंदु वह फ़ील्ड है जहाँ निष्कर्ष स्थित है (locator.field) और छल्ला तुलना का फ़ील्ड है; मिलान issues[] में और न चल पाने वाली जाँच skipped[] में जाती है">
 </picture>
 
-![dsh-demurrage-ledger का असली टर्मिनल रन](docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 
