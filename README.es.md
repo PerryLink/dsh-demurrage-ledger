@@ -11,7 +11,7 @@
 
 Un verificador de DeepSeek Harness para los puestos de tráfico marítimo, aduanas y liquidación: lee un libro formado por una cabecera y una fila por contenedor, comprueba integridad y aritmética, y devuelve una lista de qué es incoherente, dónde y qué corregir.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
