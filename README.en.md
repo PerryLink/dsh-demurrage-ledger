@@ -7,13 +7,13 @@
 
 # dsh-demurrage-ledger
 
-Current version `0.2.15`.
+Current version `0.2.16`.
 
 **Point out the numbers in a demurrage and detention ledger that do not add up — row by row, without pronouncing a verdict.**
 
 A DeepSeek Harness checker for shipping, customs and settlement desks: it reads a ledger made of a header plus one row per container, checks completeness and arithmetic, and returns a list of what is inconsistent, where, and what to fix.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

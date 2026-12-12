@@ -7,13 +7,13 @@
 
 # dsh-demurrage-ledger
 
-当前版本 `0.2.15`。
+当前版本 `0.2.16`。
 
 **把一份滞箱费台账里说不通的数字逐行指出来——只列差异，不替你定性。**
 
 面向船务、报关与供应链结算岗的 DeepSeek Harness 核查插件：读一份「表头 + 每箱一行」的滞箱费台账，核对齐备性与算术，输出「哪一行、哪一栏、差什么」的清单。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
