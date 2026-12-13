@@ -7,7 +7,7 @@
 
 # dsh-demurrage-ledger
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Point out the numbers in a demurrage and detention ledger that do not add up — row by row, without pronouncing a verdict.**
 
@@ -48,9 +48,9 @@ It lists only the differences the material itself can evidence: it does not deci
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger field × rule matrix: the seven rules read ten ledger fields only; a filled dot marks the field a finding is located on (locator.field), a ring marks a field the rule compares against; hits go to issues[], checks that cannot run go to skipped[]">
 </picture>
 
-![dsh-demurrage-ledger: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 ## Three-step setup
 

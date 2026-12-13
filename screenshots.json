@@ -3,12 +3,14 @@
     "path": "docs/assets/dsh-demurrage-ledger-hero.png",
     "kind": "hero",
     "alt": "dsh-demurrage-ledger terminal output",
-    "caption": "Real dsh-demurrage-ledger checker output; 31 tests passed."
+    "caption": "Illustrative mockup: rendered from dsh-demurrage-ledger checker output; 31 tests passed.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-demurrage-ledger-demo.gif",
     "kind": "demo",
     "alt": "Animated dsh-demurrage-ledger terminal session",
-    "caption": "The same run, assembled line by line."
+    "caption": "Illustrative mockup: The same run, assembled line by line.",
+    "illustrative": true
   }
 ]

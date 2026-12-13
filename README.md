@@ -7,7 +7,7 @@
 
 # dsh-demurrage-ledger
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **把一份滞箱费台账里说不通的数字逐行指出来——只列差异，不替你定性。**
 
@@ -39,9 +39,9 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
 
 ## 它是什么
 
-![dsh-demurrage-ledger 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-demurrage-ledger` 读取一份滞箱费台账（表头加每个集装箱一行），核对这份台账自身的齐备与算术：每行是否至少填写了箱号或提单号、免箱期起算日与还箱日期是否可解析且先后成立、超期天数是否等于两个日期之差减去免箱期、金额是否等于超期天数乘以费率、币制是否写成三位字母代码、箱号是否重复、备注栏是否残留未替换的模板占位符。免箱期与费率一律取自台账本身，台账的列名可以是中文，也可以是英文。
 

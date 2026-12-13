@@ -46,9 +46,9 @@ Enumera apenas as diferenças que o próprio material consegue provar: não deci
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="Matriz de campos × regras do dsh-demurrage-ledger: as sete regras leem apenas dez campos do registo; o ponto cheio marca o campo onde o achado é localizado (locator.field) e o anel um campo de comparação; os achados vão para issues[] e as verificações não executadas para skipped[]">
 </picture>
 
-![dsh-demurrage-ledger: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 

@@ -46,9 +46,9 @@ dsh plugin --profile <name> add dsh-demurrage-ledger
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-flow-v5-light.svg" width="100%" alt="dsh-demurrage-ledger फ़ील्ड × नियम मैट्रिक्स: सात नियम केवल दस बही फ़ील्ड पढ़ते हैं; भरा बिंदु वह फ़ील्ड है जहाँ निष्कर्ष स्थित है (locator.field) और छल्ला तुलना का फ़ील्ड है; मिलान issues[] में और न चल पाने वाली जाँच skipped[] में जाती है">
 </picture>
 
-![dsh-demurrage-ledger का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
+![dsh-demurrage-ledger का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 
