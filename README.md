@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-zh-light.webp" width="100%" alt="dsh-demurrage-ledger 横幅：台账的一行 → DL-003 日期与免箱期算式 → 一条带定位的发现（第 2 行 overdueDays）">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png" width="100%" alt="dsh-demurrage-ledger 真实工具结果卡片：DeepSeek Harness Web UI 中 demurrage_ledger 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>demurrage_ledger</code> 工具结果的真实渲染——输入为材料文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-demurrage-ledger
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **把一份滞箱费台账里说不通的数字逐行指出来——只列差异，不替你定性。**
 
@@ -323,7 +324,7 @@ node ../scripts/sync-shared.mjs dsh-demurrage-ledger   # 刷新 src/shared
 
 插件是 **data-only** 的：`src/model.ts` 声明表格形状，共享件提供读取器与检查引擎，规则库声明每一项检查。发布前 `prepublishOnly` 会重跑门禁，未构建或漂移的树无法出包。
 
-配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成：Pillow 画 zh/en 深浅四张 hero 横幅，字段 × 规则矩阵是手写的深浅双版 SVG；可重复执行：`python scripts/gen-readme-assets.py`。
+结构图与旧的 hero 横幅仍由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画 zh/en 深浅四张 hero 横幅，字段 × 规则矩阵是手写的深浅双版 SVG；可重复执行：`python scripts/gen-readme-assets.py`）。**README 的 hero 已换成真实截图** `docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH v0.3.0-rc.1 Web UI 渲染并 Playwright 截图（2026-12-13）；程序生成的旧 hero 横幅保留在 `docs/assets/` 供外链使用。
 
 Topics：`dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `demurrage`, `ledger`
 

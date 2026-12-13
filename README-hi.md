@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger बैनर: बही की एक पंक्ति → DL-003 दिनांक और मुफ़्त-दिन गणना → स्थान के साथ एक निष्कर्ष (पंक्ति 2, overdueDays)">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png" width="100%" alt="dsh-demurrage-ledger का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में demurrage_ledger कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आउटपुट जाँच रिपोर्ट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>demurrage_ledger</code> टूल-परिणाम का Web UI रेंडर — इनपुट में सामग्री फ़ाइल का पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-demurrage-ledger
 
@@ -321,7 +322,7 @@ node ../scripts/sync-shared.mjs dsh-demurrage-ledger   # src/shared ताज़
 
 प्लगइन **केवल डेटा** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट पाठक और जाँच इंजन देता है, और नियम-पैक हर जाँच घोषित करता है। `prepublishOnly` गेट दोबारा चलाता है, इसलिए बिना बिल्ड या ड्रिफ़्ट वाला ट्री प्रकाशित नहीं हो सकता।
 
-चित्र [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से बनते हैं (Pillow zh/en के चार हल्के/गहरे हीरो बैनर बनाता है; फ़ील्ड × नियम मैट्रिक्स हाथ से लिखा हल्का/गहरा SVG है); दोबारा चलाने के लिए `python scripts/gen-readme-assets.py`।
+संरचना-चित्र और पुराने hero बैनर अब भी [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनते हैं (Pillow zh/en के चार हल्के/गहरे hero बैनर बनाता है; फ़ील्ड × नियम मैट्रिक्स हाथ से लिखा हल्का/गहरा SVG है; दोबारा चलाई जा सकती हैं: `python scripts/gen-readme-assets.py`)। **README का hero अब वास्तविक स्क्रीनशॉट है**: `docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png`, जिसे DSH v0.3.0-rc.1 Web UI द्वारा वास्तविक टूल-आउटपुट वाले सत्र को रेंडर करने के बाद Playwright से लिया गया; सत्र `00-live/fleet-2026-12-13/assets/toolview-capture/` की पाइपलाइन ने अलग `DSH_HOME` में बनाया (2026-12-13); पुराने hero बैनर बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `demurrage`, `ledger`
 

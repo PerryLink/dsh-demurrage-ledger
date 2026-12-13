@@ -12,5 +12,38 @@
     "alt": "Animated dsh-demurrage-ledger terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-demurrage-ledger real tool-result card: the demurrage_ledger call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the demurrage_ledger tool result from a fixture session built with the tool's real output (33-test checker; 1 warn, 1 skipped). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T11:44:38.237Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-c/toolview-demurrage-20261213/session.v4.jsonl",
+    "session_id": "toolview-demurrage-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-c/scripts/capture-real-v2.mjs <token-url-file> toolview-demurrage-20261213 demurrage_ledger docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"demurrage_ledger\"]",
+      "card_state_ok": "[data-tool=\"demurrage_ledger\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"demurrage_ledger\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"demurrage_ledger\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"demurrage_ledger\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-demurrage-ledger 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+      "output contains \"## 差异明细\" and \"### warn（1 条）\"",
+      "output contains \"`DL-001` [第1行 · 字段 containerNo] 第 1 行 containerNo、blNo 都为空\"",
+      "output contains \"`DL-006`：材料没有「containerNo」列，本条不适用\"",
+      "zero page errors; viewport 1440x900"
+    ],
+    "image_sha256": "70c9c29e644638b9da22bc65aeb7f5f12a8cfc74fc8443f412107a1d1c42b8a1",
+    "image_bytes": 106045
   }
 ]

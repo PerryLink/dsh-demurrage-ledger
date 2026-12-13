@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-hero-en-light.webp" width="100%" alt="dsh-demurrage-ledger: una fila del libro → la aritmética de fechas y días libres de DL-003 → un hallazgo localizado (fila 2, overdueDays)">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-demurrage-ledger/main/docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de la herramienta dsh-demurrage-ledger: la llamada demurrage_ledger expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>demurrage_ledger</code> — la ruta del material como entrada y el informe Markdown real de la herramienta como salida. La sesión es un fixture construido a partir de la salida real y cargado por el host, no un mockup.</sub>
 
 # dsh-demurrage-ledger
 
@@ -321,7 +322,7 @@ node ../scripts/sync-shared.mjs dsh-demurrage-ledger   # refrescar src/shared
 
 El plugin es **solo datos**: `src/model.ts` declara la forma de la tabla, el kit compartido aporta el lector y el motor de comprobación, y el paquete de reglas declara cada comprobación. `prepublishOnly` vuelve a ejecutar la puerta, de modo que una publicación no puede salir con un árbol sin compilar o desviado.
 
-Las imágenes las genera [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow dibuja los cuatro banners hero zh/en claro/oscuro; la matriz de campos × reglas es un SVG claro/oscuro escrito a mano); vuelva a ejecutarlo con `python scripts/gen-readme-assets.py`.
+El diagrama de estructura y los banners hero heredados se siguen generando programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow dibuja los cuatro banners hero zh/en claro/oscuro; la matriz de campos × reglas es un SVG claro/oscuro escrito a mano; se pueden volver a ejecutar: `python scripts/gen-readme-assets.py`). El **hero del README es ahora una captura real**: `docs/assets/dsh-demurrage-ledger-tool-card-2026-12-13.png`, tomada con Playwright después de que la interfaz web de DSH v0.3.0-rc.1 renderizara una sesión fixture con la salida real de la herramienta creada por la tubería de `00-live/fleet-2026-12-13/assets/toolview-capture/` en un `DSH_HOME` aislado (2026-12-13); los banners hero heredados permanecen en `docs/assets/` para enlaces externos.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `demurrage`, `ledger`
 
