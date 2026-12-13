@@ -8,6 +8,8 @@
 
 # dsh-demurrage-ledger
 
+Versión actual `0.2.20`.
+
 **Señala fila por fila los números de un libro de demoras y detenciones que no cuadran, sin pronunciar un veredicto.**
 
 Un verificador de DeepSeek Harness para los puestos de tráfico marítimo, aduanas y liquidación: lee un libro formado por una cabecera y una fila por contenedor, comprueba integridad y aritmética, y devuelve una lista de qué es incoherente, dónde y qué corregir.

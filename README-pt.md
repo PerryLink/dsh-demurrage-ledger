@@ -8,6 +8,8 @@
 
 # dsh-demurrage-ledger
 
+Versão atual `0.2.20`.
+
 **Aponte linha a linha os números de um registo de demoras e detenções que não fecham — sem dar um veredicto.**
 
 Um verificador do DeepSeek Harness para os postos de tráfego marítimo, alfândega e liquidação: lê um registo formado por um cabeçalho e uma linha por contentor, verifica integridade e aritmética e devolve uma lista do que está incoerente, onde e o que corrigir.
