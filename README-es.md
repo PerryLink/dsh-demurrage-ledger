@@ -170,6 +170,8 @@ Con el fixture de prueba `DL-001`, **entrada**:
 | La celda de moneda dice `美元`, o `usd`. ¿Se informa? | Sí. `DL-005` informa de todo valor de `currency` que no coincida con el patrón del paquete, `^[A-Z]{3}$` por defecto: tres letras mayúsculas como `USD`. Es solo una comprobación de forma y no juzga si esa moneda es la correcta para la liquidación. Su base es la única norma pública que cita el paquete, y su excerpt deja constancia de que el texto del artículo no se obtuvo, por lo que la regla se queda en warn. Sin columna de moneda, la regla se nombra en `skipped`. |
 | El mismo número de contenedor aparece en dos filas. ¿Es un registro duplicado? | `DL-006` informa de la fila cuando un valor de `containerNo` se repite, comparando sin espacios, y señala la fila anterior con la que coincide. Solo comprueba la unicidad, y un hallazgo requiere confirmación humana: un contenedor devuelto por etapas, o liberado y vuelto a retener, puede ocupar legítimamente dos filas — dígalo en la observación en vez de borrar una fila. Sin columna `containerNo`, la regla informa de que no pudo ejecutarse en lugar de pasar en silencio. |
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Configuración
 
 Todos los parámetros ajustables viven en el esquema Schemastery de `src/config.ts`, por lo que se cambian desde `cordis.yml` sin tocar el código; los umbrales por regla están en el paquete de reglas bajo `rules/`.
@@ -262,7 +264,7 @@ Este plugin no comparte estado mutable con otros plugins de DSH. La evidencia es
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un mes entero de libros use `ptc`, así el coste del esquema se paga una vez |

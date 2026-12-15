@@ -170,6 +170,8 @@ Com o fixture de teste `DL-001`, **entrada**:
 | A célula da moeda diz `美元`, ou `usd`. Isso é reportado? | Sim. `DL-005` reporta qualquer valor de `currency` que não corresponda ao padrão do pacote, `^[A-Z]{3}$` por omissão: três letras maiúsculas como `USD`. É apenas uma verificação de forma e não julga se essa moeda é a correta para a liquidação. A sua base é a única norma pública citada pelo pacote, e o seu excerpt regista que o texto do artigo não foi obtido, pelo que a regra fica em warn. Sem coluna de moeda, a regra indica-se em `skipped`. |
 | O mesmo número de contentor aparece em duas linhas. É um registo duplicado? | `DL-006` reporta a linha quando um valor de `containerNo` se repete, comparando sem espaços, e indica a linha anterior com que coincide. Verifica apenas a unicidade, e um resultado exige confirmação humana: um contentor devolvido por etapas, ou liberto e novamente retido, pode legitimamente ocupar duas linhas — diga-o na observação em vez de apagar uma linha. Sem coluna `containerNo`, a regra reporta que não pôde ser executada em vez de passar em silêncio. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Configuração
 
 Todos os parâmetros ajustáveis ficam no esquema Schemastery de `src/config.ts`, portanto mudam pelo `cordis.yml` sem editar código; os limites por regra ficam no pacote de regras sob `rules/`.
@@ -262,7 +264,7 @@ Este plugin não partilha estado mutável com outros plugins DSH. A evidência �
 
 | Superfície | Estado |
 |---|---|
-| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. O `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e o host aplica-o desde 0.2.1 |
+| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. O `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e o host aplica-o desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada ao modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um mês inteiro de registos use `ptc`, assim o custo do esquema é pago uma vez |
