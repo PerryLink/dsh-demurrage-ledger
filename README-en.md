@@ -8,7 +8,7 @@
 
 # dsh-demurrage-ledger
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Point out the numbers in a demurrage and detention ledger that do not add up — row by row, without pronouncing a verdict.**
 
