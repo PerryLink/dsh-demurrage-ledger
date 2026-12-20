@@ -8,7 +8,7 @@
 
 # dsh-demurrage-ledger
 
-Versión actual `0.2.22`.
+Versión actual `0.2.23`.
 
 **Señala fila por fila los números de un libro de demoras y detenciones que no cuadran, sin pronunciar un veredicto.**
 
