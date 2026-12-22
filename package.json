@@ -1,7 +1,7 @@
 {
   "name": "dsh-demurrage-ledger",
   "version": "0.2.24",
-  "description": "滞箱费台账核对（按免箱期与费率核对超期天数与金额的自洽性，仅提示差异，不作出定性结论）",
+  "description": "滞箱费台账核对插件：按免箱期、起算与还箱日期及费率核对超期天数与金额自洽性并输出逐行复核差异。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "samples",
     "TROUBLESHOOTING.md",
