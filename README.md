@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -60,6 +60,11 @@ node samples/quickstart/run.mjs
 请用 demurrage_ledger 核对 samples/quickstart/input/DL-001-unsafe.json 这份滞箱费台账。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **7 条数据驱动规则（`DL-001`–`DL-007`）**：覆盖箱号/提单号必填、起算日与还箱日可解析且先后成立、超期天数算术（`returnAt − startAt − freeDays`）、金额算术（`overdueDays × rate`）、3 位大写币制代码（GB/T 12406）、箱号唯一性与备注占位符排查。
@@ -109,7 +114,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考标准**：GB/T 12406（币制代码格式）与台账算术/可追溯性原则
 
