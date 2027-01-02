@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Demurrage ledger check",
-    "description": "Point out the numbers in a demurrage and detention ledger that do not add up — row by row, without pronouncing a verdict."
+    "description": "Point out the numbers in a demurrage and detention ledger that do not add up — row by row, without pronouncing a verdict.",
+    "detail": "docs/MARKET-en.md"
   }
 }
